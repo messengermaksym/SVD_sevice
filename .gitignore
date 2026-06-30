@@ -1,0 +1,9 @@
+.agents/
+.tmp/
+.env
+credentials.json
+token.json
+C:/Users/Maksym/.gemini/antigravity-ide/brain/
+node_modules/
+dist/
+.DS_Store
